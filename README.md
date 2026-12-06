@@ -4,7 +4,7 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=deekshithgodha&label=Profile%20views&color=0e75b6&style=flat" alt="deekshithgodha" /> </p>
 - 🌱 I’m currently learning **API-Flask intigration**
 
-• 👨‍💻 All of my projects are available at [deekshith.tech](deekshith.tech)
+• 👨‍💻 All of my projects are available at [deekshith.tech](https://portfolio2-smoky-alpha.vercel.app/)
 
 • 📫 How to reach me _godhadeekshith799@gmail.com_
 
